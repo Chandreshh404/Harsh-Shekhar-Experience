@@ -1,0 +1,10 @@
+{
+  "title": "The Harsh Shekhar Experience",
+  "version": "1.0",
+  "photos": 13,
+  "stack": [
+    "HTML",
+    "CSS",
+    "Vanilla JavaScript"
+  ]
+}
